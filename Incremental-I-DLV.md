@@ -3,7 +3,7 @@
 **e-mail:** lastname@mat.unical.it - [https://www.mat.unical.it](https://www.mat.unical.it)
 
 **_I<sup>2</sup>DLV_ version:** 
-Please, refer to our code page in order to get the encodings and the binary of **I-DLV-incremental** - [code page](https://github.com/DeMaCS-UNICAL/Incremental-maintenance-of-overgrounded-logic-programs-with-tailored-simplifications)
+Please, refer to our code page in order to get the encodings and the binary of **_I<sup>2</sup>DLV_** - [code page](https://github.com/DeMaCS-UNICAL/Incremental-maintenance-of-overgrounded-logic-programs-with-tailored-simplifications)
 
 # Table of Contents
 1. [Benchmarks](#benchmark)<br/>
