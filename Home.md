@@ -11,6 +11,9 @@ Please, refer to our code page in order to get the encodings and the binary of *
  1.2. [Pacman-10](#pacman10)<br/>
  1.3. [Pacman-20](#pacman20)<br/>
  1.4. [Pacman-30](#pacman30)
+2. [Additional Material](#additionalmaterial)<br/>
+ 2.1. [Encodings](#encodings)<br/>
+ 2.2. [CSV](#csv)<br/>
 
 The benchmarks `Pacman-10`, `Pacman-20` and `Pacman-30` differ in the extension of the predicate distance, which is limited to a grid of respectively 10x10, 20x20 and 30x30 tiles. Results of the benchmark `Pacman-30` are those presented in our paper. 
 
@@ -72,6 +75,16 @@ PROGRAM SIZE |
 
 Detailed _pacman30.csv_ file can be downloaded [here](https://www.mat.unical.it/pacenza/storage/incremental-idlv/csv/pacman30.csv).
 
+<a name="additionalmaterial"></a>
+
+# Additional Material
+
+<a name="encodings"></a>
+
+## Encondings
+The encodings used in the plots are available online - [Download encodings](https://www.mat.unical.it/pacenza/storage/incremental-idlv/encodings/encodings.zip)
+
+<a name="csv"></a>
 
 ## CSV data
 All the data used in the plots can be found at the following links.
@@ -87,5 +100,3 @@ All the data used in the plots can be found at the following links.
 * Giovambattista Ianni
 * Francesco Pacenza
 * Jessica Zangari
-
-
