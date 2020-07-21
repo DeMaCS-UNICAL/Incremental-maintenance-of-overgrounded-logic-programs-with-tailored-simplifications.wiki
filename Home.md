@@ -111,7 +111,7 @@ Our reference operating system was Ubuntu 18.04.3 Server LTS 64bit.
  
 <a name="pacmantest"></a>
 
-## PACMAN BENCHMARK
+## **PACMAN BENCHMARK**
 The Pacman benchmark can be run with different visibility horizons for the Pacman character. You can change the visibility horizon simply running the script `updatePacmanHorizon.sh`. The horizon can be specified through an ARGV parameter that can be 10, 20 or 30 depending from the value you want to set. The visibility horizon influences the number of cells in the game grid that can be seen by the Pacman.
   * `./updatePacmanHorizon.sh [VALUE]` 
 
@@ -130,12 +130,12 @@ or
 
 <a name="mmediatest"></a>
 
-## MMEDIA BENCHMARK
-The Content Caching benchmark (`mmedia`) has been run using both _`I`<sup>`2`</sup>`-DLV`_ `+ external_solver` and `Ticker`.
+## **MMEDIA BENCHMARK**
+The Content Caching benchmark (`mmedia`) has been run using both _`I`<sup>`2`</sup>`-DLV`_`+external_solver` and `Ticker`.
 
 <a name="mmediatest_i2dlv"></a>
 
-### **_I<sup>2</sup>-DLV_+ external_solver execution**
+### **_I<sup>2</sup>-DLV_+external_solver execution**
 Mmedia benchmark can be run by passing to I<sup>2</sup>-DLV the input file `mmedia.xml`. The system will produce in output a series of ground programs stored in the folder `mmedia/mmedia_ground`. Each ground program correspond to a next shot repeted over the knowledge base with a new set of input fact.
   * `../idlv-incremental/i2dlv --isd --istats=1 < mmedia.xml`
 
@@ -164,6 +164,21 @@ for running the Ticker system, or as
   * `./runDstream.sh clingo 2> output.txt`
 
 for using clingo in non-incremental mode.
+
+<a name="nqueenstest"></a>
+
+## **N-QUEENS BENCHMARK**
+The N-Queens benchmark can be reproduced simply running the following commands.
+ * `../idlv-incremental/i2dlv --isd --choice-rewriting=0 --istats=1 < nqueens.xml`
+
+To disable the desimplification/simplification strategy presented in the ICLP 2020 submission, one can just omit the `--isd` switch:
+  * `../idlv-incremental/i2dlv --choice-rewriting=0 --istats=1 < nqueens.xml`
+
+Then, each produced ground program can be solved using one of the solver provided in this suite (`dlv2` or `clingo5.4`).
+  * `../solver/dlv2 --mode=wasp < nqueens/nqueens_ground/shot.X`
+
+or
+  * `../solver/clingo5.4 --mode=clasp nqueens/nqueens_ground/shot.X`
 
 # Additional Material
 
