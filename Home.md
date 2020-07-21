@@ -7,13 +7,14 @@
  1.1. [Content Caching](#mmedia)<br/>
  1.2. [Pacman-10](#pacman10)<br/>
  1.3. [Pacman-20](#pacman20)<br/>
- 1.4. [Pacman-30](#pacman30)
+ 1.4. [Pacman-30](#pacman30)<br/>
+ 1.5. [N-queens (choice points)](#nqueens)<br/>
 2. [How to run the experiments](#runexperiments)<br/>
  2.1. [Pacman](#pacmantest)<br/>
  2.2. [Mmedia](#mmediatest)<br/>
   2.2.1. [I<sup>2</sup>-DLV execution](#mmediatest_i2dlv)<br/>
   2.2.2. [Ticker execution](#mmediatest_ticker)<br/>
- 2.3. [N-queens (choice points)](#nqueenstest)<br/>
+ 2.3. [N-queens](#nqueenstest)
 3. [Additional Material](#additionalmaterial)<br/>
  3.1. [Encodings](#encodings)<br/>
  3.2. [CSV](#csv)<br/>
@@ -80,7 +81,7 @@ PROGRAM SIZE |
 
 Detailed _pacman30.csv_ file can be downloaded [here](https://www.mat.unical.it/pacenza/storage/incremental-idlv/csv/pacman30.csv).
 
-<a name="nqueenstest"></a>
+<a name="nqueens"></a>
 
 ## **N-queens choice points**
 _I<sup>2</sup>DLV+SOLVER WITH SIMPLIFICATIONS_ | _I<sup>2</sup>DLV+SOLVER WITHOUT SIMPLIFICATIONS_
