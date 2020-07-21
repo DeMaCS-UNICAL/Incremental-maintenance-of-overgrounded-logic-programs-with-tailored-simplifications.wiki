@@ -103,6 +103,7 @@ You can run all the tests using the I<sup>2</sup>-DLV version with or without th
 If you want to test the basic version of I<sup>2</sup>-DLV (**without** the simplification/desimplification steps), just run the same command as before without the `--isd` option
   * `../idlv-incremental/i2dlv --istats=1 < file.xml`
 
+Where `file.xml` is the template command stub file to be specified in order to run the test at hand.
  
 <a name="pacmantest"></a>
 
