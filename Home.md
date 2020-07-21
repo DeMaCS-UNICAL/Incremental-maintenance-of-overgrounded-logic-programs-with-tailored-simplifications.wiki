@@ -16,6 +16,7 @@ Please, refer to our code page in order to get the encodings and the binary of *
  2.2. [Mmedia](#mmediatest)<br/>
   2.2.1. [I<sup>2</sup>-DLV execution](#mmediatest_i2dlv)<br/>
   2.2.2. [Ticker execution](#mmediatest_ticker)<br/>
+ 2.3. [N-queens (choice points)](#nqueenstest)<br/>
 3. [Additional Material](#additionalmaterial)<br/>
  3.1. [Encodings](#encodings)<br/>
  3.2. [CSV](#csv)<br/>
@@ -25,7 +26,7 @@ The benchmarks `Pacman-10`, `Pacman-20` and `Pacman-30` differ in the extension 
 <a name="benchmarks"></a>
 # Benchmarks
 <a name="mmedia"></a>
-## Content Caching
+## **Content Caching**
 ### Time performance
 _I<sup>2</sup>DLV_ | _I<sup>2</sup>DLV_+SOLVER
 :-------------------------:|:-------------------------:
@@ -39,7 +40,7 @@ PROGRAM SIZE |
 Detailed _mmedia.csv_ file can be downloaded [here](https://www.mat.unical.it/pacenza/storage/incremental-idlv/csv/mmedia.csv).
 
 <a name="pacman10"></a>
-## Pacman size 10
+## **Pacman size 10**
 ### Time performance
 _I<sup>2</sup>DLV_ | _I<sup>2</sup>DLV_+SOLVER
 :-------------------------:|:-------------------------:
@@ -53,7 +54,7 @@ PROGRAM SIZE |
 Detailed _pacman10.csv_ file can be downloaded [here](https://www.mat.unical.it/pacenza/storage/incremental-idlv/csv/pacman10.csv).
 
 <a name="pacman20"></a>
-## Pacman size 20
+## **Pacman size 20**
 ### Time performance
 _I<sup>2</sup>DLV_ | _I<sup>2</sup>DLV_+SOLVER
 :-------------------------:|:-------------------------:
@@ -67,7 +68,7 @@ PROGRAM SIZE |
 Detailed _pacman20.csv_ file can be downloaded [here](https://www.mat.unical.it/pacenza/storage/incremental-idlv/csv/pacman20.csv).
 
 <a name="pacman30"></a>
-## Pacman size 30
+## **Pacman size 30**
 ### Time performance
 _I<sup>2</sup>DLV_ | _I<sup>2</sup>DLV_+SOLVER
 :-------------------------:|:-------------------------:
@@ -79,6 +80,14 @@ PROGRAM SIZE |
 <img src="https://www.mat.unical.it/pacenza/storage/incremental-idlv/images/pacman30_size.png" width="455"/>|
 
 Detailed _pacman30.csv_ file can be downloaded [here](https://www.mat.unical.it/pacenza/storage/incremental-idlv/csv/pacman30.csv).
+
+<a name="nqueenstest"></a>
+
+## **N-queens choice points**
+_I<sup>2</sup>DLV+SOLVER WITH SEMPLIFICATIONS_ | _I<sup>2</sup>DLV+SOLVER WITHOUT SEMPLIFICATIONS_
+:-------------------------:|:-------------------------:
+<img src="https://www.mat.unical.it/pacenza/storage/incremental-idlv/images/nqueens_choicePoints_isd.png" width="455"/>  |  <img src="https://www.mat.unical.it/pacenza/storage/incremental-idlv/images/nqueens_choicePoints_noisd.png" width="455"/>
+
 
 <a name="additionalmaterial"></a>
 
@@ -156,6 +165,7 @@ All the data used in the plots can be found at the following links.
 * [pacman10.csv](https://www.mat.unical.it/pacenza/storage/incremental-idlv/csv/pacman10.csv)
 * [pacman20.csv](https://www.mat.unical.it/pacenza/storage/incremental-idlv/csv/pacman20.csv)
 * [pacman30.csv](https://www.mat.unical.it/pacenza/storage/incremental-idlv/csv/pacman30.csv)
+* [nqueens_choicePoints.csv](https://www.mat.unical.it/pacenza/storage/incremental-idlv/csv/nqueens_choicePoints.csv)
 
 
 <a name="team"></a>
