@@ -83,7 +83,7 @@ Detailed _pacman30.csv_ file can be downloaded [here](https://www.mat.unical.it/
 <a name="nqueenstest"></a>
 
 ## **N-queens choice points**
-_I<sup>2</sup>DLV+SOLVER WITH SEMPLIFICATIONS_ | _I<sup>2</sup>DLV+SOLVER WITHOUT SEMPLIFICATIONS_
+_I<sup>2</sup>DLV+SOLVER WITH SIMPLIFICATIONS_ | _I<sup>2</sup>DLV+SOLVER WITHOUT SIMPLIFICATIONS_
 :-------------------------:|:-------------------------:
 <img src="https://www.mat.unical.it/pacenza/storage/incremental-idlv/images/nqueens_choicePoints_isd.png" width="455"/>  |  <img src="https://www.mat.unical.it/pacenza/storage/incremental-idlv/images/nqueens_choicePoints_noisd.png" width="455"/>
 
