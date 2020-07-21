@@ -19,7 +19,6 @@
  3.2. [CSV](#csv)<br/>
 4. [Binaries, Github repository and misc](#binaries)<br/>
 
-The benchmarks `Pacman-10`, `Pacman-20` and `Pacman-30` differ in the extension of the predicate distance, which is limited to a grid of respectively 10x10, 20x20 and 30x30 tiles. Results of the benchmark `Pacman-30` are those presented in our paper. 
 
 <a name="benchmarks"></a>
 # Benchmarks
@@ -67,6 +66,8 @@ Detailed _pacman20.csv_ file can be downloaded [here](https://www.mat.unical.it/
 
 <a name="pacman30"></a>
 ## **Pacman size 30**
+The benchmarks `Pacman-10`, `Pacman-20` and `Pacman-30` differ in the extension of the predicate _distance_, which is limited to a grid of respectively 10x10, 20x20 and 30x30 tiles. Results of the benchmark `Pacman-30` are those presented in our paper. 
+
 ### Time performance
 _I<sup>2</sup>DLV_ | _I<sup>2</sup>DLV_+SOLVER
 :-------------------------:|:-------------------------:
