@@ -2,9 +2,6 @@
 
 **e-mail:** lastname@mat.unical.it - [https://www.mat.unical.it](https://www.mat.unical.it)
 
-**_I<sup>2</sup>DLV_ binaries ** 
-Encodings and binaries of **_I<sup>2</sup>DLV_** are available from our github page - [code page](https://github.com/DeMaCS-UNICAL/Incremental-maintenance-of-overgrounded-logic-programs-with-tailored-simplifications)
-
 # Table of Contents
 1. [Benchmarks](#benchmark)<br/>
  1.1. [Content Caching](#mmedia)<br/>
@@ -20,6 +17,7 @@ Encodings and binaries of **_I<sup>2</sup>DLV_** are available from our github p
 3. [Additional Material](#additionalmaterial)<br/>
  3.1. [Encodings](#encodings)<br/>
  3.2. [CSV](#csv)<br/>
+4. [Binaries, Github repository and misc](#binaries)<br/>
 
 The benchmarks `Pacman-10`, `Pacman-20` and `Pacman-30` differ in the extension of the predicate distance, which is limited to a grid of respectively 10x10, 20x20 and 30x30 tiles. Results of the benchmark `Pacman-30` are those presented in our paper. 
 
@@ -167,6 +165,10 @@ All the data used in the plots can be found at the following links.
 * [pacman30.csv](https://www.mat.unical.it/pacenza/storage/incremental-idlv/csv/pacman30.csv)
 * [nqueens_choicePoints.csv](https://www.mat.unical.it/pacenza/storage/incremental-idlv/csv/nqueens_choicePoints.csv)
 
+## Binaries, github repository and misc
+
+<a name="binaries"></a>
+Further encodings, binaries and much else are available from our [code page](https://github.com/DeMaCS-UNICAL/Incremental-maintenance-of-overgrounded-logic-programs-with-tailored-simplifications)
 
 <a name="team"></a>
 
