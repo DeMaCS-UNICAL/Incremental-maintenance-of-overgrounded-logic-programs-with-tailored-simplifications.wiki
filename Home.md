@@ -94,7 +94,9 @@ _I<sup>2</sup>DLV+SOLVER WITH SEMPLIFICATIONS_ | _I<sup>2</sup>DLV+SOLVER WITHOU
 <a name="runexperiments"></a>
 
 # HOW TO RUN THE EXPERIMENTS
-First of all you need to unzip the `idlv_incremental.zip` archive available in our [code page](https://github.com/DeMaCS-UNICAL/Incremental-maintenance-of-overgrounded-logic-programs-with-tailored-simplifications) and, then, you have to move in the ICLP2020 benchmarks folder. Run the shell command
+First of all you need to unzip the `idlv_incremental.zip` archive available in our [code page](https://github.com/DeMaCS-UNICAL/Incremental-maintenance-of-overgrounded-logic-programs-with-tailored-simplifications) and, then, you have to move in the ICLP2020 benchmarks folder. This package is comprehensive of binaries, program encodings, inputs and any other related files.
+
+Run the shell command
   * `cd ./idlv-incremental/ICLP2020_benchmarks`
 
 You can run all the tests using the I<sup>2</sup>-DLV version with or without the simplification/desimplification steps. If you want to test the performance of the system **with** the simplification/desimplification steps, you need to pass as argument of the executable the option `--isd` followed by the option `--istats=1` to get also some statistics overview.
@@ -166,8 +168,8 @@ for using clingo in non-incremental mode.
 
 <a name="encodings"></a>
 
-## Encondings
-The encodings used in the plots are available online - [Download encodings](https://www.mat.unical.it/pacenza/storage/incremental-idlv/encodings/encodings.zip)
+## Encodings
+An archive containing program encodings only is available [here](https://www.mat.unical.it/pacenza/storage/incremental-idlv/encodings/encodings.zip)
 
 <a name="csv"></a>
 
