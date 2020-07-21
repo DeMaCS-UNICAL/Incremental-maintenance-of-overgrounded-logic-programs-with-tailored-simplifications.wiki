@@ -103,18 +103,22 @@ You can run all the tests using the I<sup>2</sup>-DLV version with or without th
 If you want to test the basic version of I<sup>2</sup>-DLV (**without** the simplification/desimplification steps), just run the same command as before without the `--isd` option
   * `../idlv-incremental/i2dlv --istats=1 < file.xml`
 
-Where `file.xml` is the template command stub file to be specified in order to run the test at hand.
+Where `file.xml` is the template command stub file to be specified in order to run the test at hand. 
+Our reference operating system was Ubuntu 18.04.3 Server LTS 64bit.  
  
 <a name="pacmantest"></a>
 
 ## PACMAN BENCHMARK
-Pacman benchmark can be run with different pacman visibility horizon. You can change the visibility horizon simply running the script `updatePacmanHorizon.sh`. The horizon can be specified through an ARGV paramenter that can be 10,20 or 30 depending from the value you want to set.
+The Pacman benchmark can be run with different visibility horizons for the Pacman character. You can change the visibility horizon simply running the script `updatePacmanHorizon.sh`. The horizon can be specified through an ARGV parameter that can be 10, 20 or 30 depending from the value you want to set. The visibility horizon influences the number of cells in the game grid that can be seen by the Pacman.
   * `./updatePacmanHorizon.sh [VALUE]` 
 
-Pacman benchmark can be run by passing to I<sup>2</sup>-DLV the input file `pacman.xml`. The system will produce in output a series of ground programs stored in the folder `pacman/pacman_ground`. Each ground program correspond to a next shot repeted over the knowledge base with a new set of input fact.
+The Pacman benchmark can be run by passing to I<sup>2</sup>-DLV the input file `pacman.xml`. The system will produce in output a series of ground programs stored in the folder `pacman/pacman_ground`. Each ground program corresponds to a reasoning shot repeated over the knowledge base with a new set of input facts.
   * `../idlv-incremental/i2dlv --isd --istats=1 < pacman.xml`
 
-Each ground program produced can be solved using one of the solver provided in this suite (`dlv2` or `clingo5.4`).
+To disable the desimplification/simplification strategy presented in the ICLP 2020 submission, one can just omit the `--isd` switch:
+  * `../idlv-incremental/i2dlv --istats=1 < pacman.xml`
+
+Each of the produced ground programs can be solved using one of the solvers provided in this suite (`dlv2` or `clingo5.4`).
   * `../solver/dlv2 --mode=wasp < pacman/pacman_ground/shot.X`
 
 or
@@ -124,7 +128,7 @@ or
 <a name="mmediatest"></a>
 
 ## MMEDIA BENCHMARK
-Content Caching benchmark (`mmedia`) has been run using both _`I`<sup>`2`</sup>`-DLV`_ `+ external_solver` and `Ticker`.
+The Content Caching benchmark (`mmedia`) has been run using both _`I`<sup>`2`</sup>`-DLV`_ `+ external_solver` and `Ticker`.
 
 <a name="mmediatest_i2dlv"></a>
 
@@ -132,7 +136,10 @@ Content Caching benchmark (`mmedia`) has been run using both _`I`<sup>`2`</sup>`
 Mmedia benchmark can be run by passing to I<sup>2</sup>-DLV the input file `mmedia.xml`. The system will produce in output a series of ground programs stored in the folder `mmedia/mmedia_ground`. Each ground program correspond to a next shot repeted over the knowledge base with a new set of input fact.
   * `../idlv-incremental/i2dlv --isd --istats=1 < mmedia.xml`
 
-Each ground program produced can be solved using one of the solver provided in this suite (`dlv2` or `clingo5.4`).
+To disable the desimplification/simplification strategy presented in the ICLP 2020 submission, one can just omit the `--isd` switch:
+  * `../idlv-incremental/i2dlv --istats=1 < pacman.xml`
+
+Each produced ground program can be solved using one of the solver provided in this suite (`dlv2` or `clingo5.4`).
   * `../solver/dlv2 --mode=wasp < mmedia/mmedia_ground/shot.X`
 
 or
@@ -143,12 +150,17 @@ or
 <a name="mmediatest_ticker"></a>
 
 ### **Ticker execution**
-Mmedia benchmark can be run using the `Ticker` system. A detailed user guide on how to `download, install` and `execute` the Ticker system can be found to the [distributed stream reasoning](http://distributed-stream-reasoner.ainf.at/distributed-system/prototype/download/) web site. It is also possible to download a `shell` script useful to immediately run the system with the same input parameter we used for our experiments.
-  * `./runDstream.sh clingo|incremental 2> output.txt`
+The Content Caching benchmark can be run using the `Ticker` system, by invoking the [distributed-sr](http://distributed-stream-reasoner.ainf.at/distributed-system/prototype/download/) engine in a single node configuration. 
+A detailed user guide on how to `download, install` and `execute` the distributed-sr and the Ticker systems can be found [here](http://distributed-stream-reasoner.ainf.at/distributed-system/prototype/download/). The system can be run with the same input parameter we used for our experiments using
+this [script](https://www.mat.unical.it/pacenza/storage/incremental-idlv/runDstream.sh) which can be run either as:
 
-The shell script can be downloaded [here](https://www.mat.unical.it/pacenza/storage/incremental-idlv/runDstream.sh).
- 
+  * `./runDstream.sh incremental 2> output.txt`
 
+for running the Ticker system, or as
+
+  * `./runDstream.sh clingo 2> output.txt`
+
+for using clingo in non-incremental mode.
 
 # Additional Material
 
